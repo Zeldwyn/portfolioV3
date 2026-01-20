@@ -1,0 +1,118 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+/* Font Awesome */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
+
+/* Tailwind CSS Directives */
+@import "tailwindcss";
+
+/* Custom Font Face (add your custom fonts here) */
+/* Example:
+@font-face {
+  font-family: 'Custom Font';
+  src: url('/font/CustomFont.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+:root {
+  /* Primary color - customize as needed */
+  --primary: #2a3e32;
+
+  /* Font family */
+  --font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --stagger-increment: 0.08s;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+  color: #2a3e32;
+  display: flex;
+  overflow-x: hidden;
+  flex-direction: column; /* Stacks children vertically */
+  min-height: 100vh; /* Body takes at least the full viewport height */
+  margin: 0;
+}
+
+/* Font Utility Classes */
+.font-mont {
+  font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+}
+
+.fade-in-left {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition-property: opacity, transform, border-color, box-shadow;
+  transition-duration: 0.5s, 0.5s, 0.3s, 0.3s;
+  transition-timing-function: ease-out, ease-out, ease, ease;
+}
+
+.fade-in-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-in-right {
+  opacity: 0;
+  transform: translateX(30px);
+  transition-property: opacity, transform, border-color, box-shadow;
+  transition-duration: 0.5s, 0.5s, 0.3s, 0.3s;
+  transition-timing-function: ease-out, ease-out, ease, ease;
+}
+
+.fade-in-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition-property: opacity, transform, border-color, box-shadow;
+  transition-duration: 0.5s, 0.5s, 0.3s, 0.3s;
+  transition-timing-function: ease-out, ease-out, ease, ease;
+}
+
+.fade-in-up.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delays - consolidated for all fade-in animations */
+.stagger-1  { transition-delay: calc(var(--stagger-increment) * 1); }
+.stagger-2  { transition-delay: calc(var(--stagger-increment) * 2); }
+.stagger-3  { transition-delay: calc(var(--stagger-increment) * 3); }
+.stagger-4  { transition-delay: calc(var(--stagger-increment) * 4); }
+.stagger-5  { transition-delay: calc(var(--stagger-increment) * 5); }
+.stagger-6  { transition-delay: calc(var(--stagger-increment) * 6); }
+.stagger-7  { transition-delay: calc(var(--stagger-increment) * 7); }
+.stagger-8  { transition-delay: calc(var(--stagger-increment) * 8); }
+.stagger-9  { transition-delay: calc(var(--stagger-increment) * 9); }
+.stagger-10 { transition-delay: calc(var(--stagger-increment) * 10); }
+.stagger-11 { transition-delay: calc(var(--stagger-increment) * 11); }
+.stagger-12 { transition-delay: calc(var(--stagger-increment) * 12); }
+
+/* Container */
+.container {
+  @apply max-w-7xl mx-auto;
+}
+
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.bounce {
+  animation: bounce-slow 2s ease-in-out infinite;
+}

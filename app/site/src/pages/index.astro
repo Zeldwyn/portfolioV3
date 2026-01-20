@@ -1,0 +1,89 @@
+---
+/**
+ * index.astro
+ * Homepage - customize sections as needed
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout>
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen flex items-center justify-center bg-gradient-to-b from-gray-50 to-white">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6 fade-in-up">
+        Welcome to Your Site
+      </h1>
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-8 fade-in-up stagger-1">
+        A brief tagline or description of what you offer goes here.
+      </p>
+      <a
+        href="#contact"
+        class="inline-block bg-gray-900 text-white px-8 py-3 rounded-lg font-semibold hover:bg-gray-800 transition-colors fade-in-up stagger-2"
+      >
+        Get Started
+      </a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 fade-in-up">
+        About Us
+      </h2>
+      <div class="max-w-3xl mx-auto text-center text-gray-600 fade-in-up stagger-1">
+        <p>
+          Add your about section content here. Describe your business, mission,
+          or value proposition.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 fade-in-up">
+        Our Services
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Service Card 1 -->
+        <div class="bg-white p-6 rounded-lg shadow-sm fade-in-up stagger-1">
+          <h3 class="text-xl font-semibold mb-4">Service One</h3>
+          <p class="text-gray-600">Description of your first service offering.</p>
+        </div>
+        <!-- Service Card 2 -->
+        <div class="bg-white p-6 rounded-lg shadow-sm fade-in-up stagger-2">
+          <h3 class="text-xl font-semibold mb-4">Service Two</h3>
+          <p class="text-gray-600">Description of your second service offering.</p>
+        </div>
+        <!-- Service Card 3 -->
+        <div class="bg-white p-6 rounded-lg shadow-sm fade-in-up stagger-3">
+          <h3 class="text-xl font-semibold mb-4">Service Three</h3>
+          <p class="text-gray-600">Description of your third service offering.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 fade-in-up">
+        Contact Us
+      </h2>
+      <div class="max-w-xl mx-auto text-center fade-in-up stagger-1">
+        <p class="text-gray-600 mb-8">
+          Ready to get started? Reach out to us today.
+        </p>
+        <!-- Add contact form, email, or embedded form here -->
+        <a
+          href="mailto:hello@example.com"
+          class="inline-block bg-gray-900 text-white px-8 py-3 rounded-lg font-semibold hover:bg-gray-800 transition-colors"
+        >
+          Email Us
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
